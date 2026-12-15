@@ -1,15 +1,27 @@
-# CBZ Converter
+<div align="center">
+  <img src="icon.png" width="75" alt="CBZConverter Icon" />
 
-## Overview
-The CBZ Converter app was created to fill in the gap of converting `.CBZ` files into `.PDF` files, directly on your Android Phone.
+  <h1>CBZConverter</h1>
+  
+  A powerful and efficient Android app to convert your <code>.cbz</code> manga archives into <code>.pdf</code> files directly on your device.
 
-## Capabilities
-- Single CBZ to PDF Conversion: Convert a single `.CBZ` file into a `.PDF` file.
-- Batch Conversion: Convert multiple `.CBZ` files into separate `.PDF` files (Multi-Select CBZ Files).
-- Sorting Options: Sort files based on their offset within the `.CBZ` file or by file name (Default is by file name in Ascending order).
-- Page Limits: Set a maximum number of pages for the PDF and automatically split the PDF into multiple parts if necessary.
-- Memory Management: Configure batch size to control memory usage during conversion. Lower values use less memory but may be slower, higher values are faster but use more memory.
-- File Name Override: Override the default name of the exported PDF (Default is the file name of the `.CBZ` file).
-- Output Directory Override: Specify an output directory for the exported PDF (Default is the `Download` directory).
-- Merging CBZ Files: Merge all selected CBZ files into a single PDF while preserving the flexibility of all previously mentioned options. 
-  - Can still apply additional configuration such as: sorting, page limits, name overrides, and directory selection to the merged PDF.
+</div>
+
+## ✨ Features
+
+- **Batch Conversion:** Convert one or many CBZ files in a single run.
+- **Smart Merging:** Merge multiple archives into a single PDF—even across different series, with clear warnings when mixing sources.
+- **Organization & Sorting:** Keep large series organized with sorting, custom output names, and optional chapter-aware auto-naming.
+- **Memory Optimized:** Control memory usage with configurable batch sizes and page limits. Huge books automatically split into parts to prevent crashes.
+- **Mihon Integration:** Browse files manually or directly load your Mihon downloads for quick checkbox selection.
+- **Customizable Output:** Optional PDF compression and the ability to pick a custom output directory.
+
+## 📱 Previews
+
+<p align="center">
+  <img src="previews/preview-1.png" width="30%" alt="Preview 1" />
+  <img src="previews/preview-2.png" width="30%" alt="Preview 2" />
+  <img src="previews/preview-3.png" width="30%" alt="Preview 3" />
+</p>
+
+---
